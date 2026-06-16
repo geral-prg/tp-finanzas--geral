@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1780363264 source:c:\users\geral\onedrive - frgp.utn.edu.ar\proyecto integrador\tp finanzas\main.cpp
+	<iostream>
+	"declaraciones.h"
+
+1780363287 source:c:\users\geral\onedrive - frgp.utn.edu.ar\proyecto integrador\tp finanzas\funciones.cpp
+	<iostream>
+
+1780363313 c:\users\geral\onedrive - frgp.utn.edu.ar\proyecto integrador\tp finanzas\declaraciones.h
+

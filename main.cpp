@@ -14,7 +14,7 @@ float pesos=0;
 int dolares=0;
 float precio_dolar=1400;
 int btc=0;
-float btc=3000;
+float btc_precio=3000;
 
 ///cantidad de rondas
 int meses=0;
